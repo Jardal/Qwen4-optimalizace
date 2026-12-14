@@ -13,6 +13,7 @@ Na notebooku nebo stroji s omezenou RAM zároveň nechceš cpát 20+ GB tabulku 
 
 # Nástroj pro konrolu vnitřního uspořádání GGUF a bezpečnostní audit
 
+viz https://github.com/Jardal/GGUF_AUDITOR
 
 # `strip_ple.py` – Správa PLE / n-gram tenzorů v GGUF souborech
 
